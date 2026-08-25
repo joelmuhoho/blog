@@ -20,7 +20,7 @@ pylint==2.4.4
 python-dotenv==1.2.2
 pytz==2019.3
 six==1.13.0
-sqlparse==0.5.4
+sqlparse==0.6.0
 typing-extensions==4.16.0
 whitenoise==4.1.4
 wrapt==1.11.2
